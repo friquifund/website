@@ -49,13 +49,13 @@ permalink: /reports/2025review
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Barcelona Actua: <span class="font-weight-normal">Migrant Up & U-Bac</span></h3>
-		<p>Scholarship that cover tuition and mentorship so students can continue studying, to which FF was able to contribute ?? €.</p>
+		<p>Scholarship that cover tuition and mentorship so students can continue studying. The program involves both group meetings and individualized support; a mentor ensures personalized follow-up and guidance to help students achieve their goals. </p>
 	</div>
 </div>
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="" class="img-fluid  p-2" alt="">
+		<img src="/assets/2025review/2025_ires.jpg" class="img-fluid  p-2" alt="">
 	</div>
 	<div class="col align-middle">
 		<h3>IRES: <span class="font-weight-normal">Click grants</span></h3>
