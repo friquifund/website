@@ -14,11 +14,14 @@ We provide **funding to NGOs** (after-school programs, robotic courses for kids,
 
 You can always find our most recent events on our <a href="https://www.linkedin.com/company/friquifund/">LinkedIn page</a>.
 
-<!--
-**Annual Overviews:**
-<ul><li><a href="https://friquifund.beefreecontent.com/ZFyI" target="_blank_">2024 Recap</a></li><li><a href="https://friquifund.beefreecontent.com/f2yT" target="_blank">2023 Recap </a></li></ul>
 
--->
+**Annual Overviews:**
+<ul>
+<li><a href="https://friquifund.org/reports/2025review" target="_blank_">2025 Recap</a></li>
+<li><a href="https://friquifund.beefreecontent.com/ZFyI" target="_blank_">2024 Recap</a></li>
+<li><a href="https://friquifund.beefreecontent.com/f2yT" target="_blank">2023 Recap </a></li></ul>
+
+
 
 ## Collaboration with NGOs
 
