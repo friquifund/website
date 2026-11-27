@@ -1,7 +1,7 @@
 ---
 layout: page
-title: 2025 in Review
-permalink: /reports/2025review
+title: 2026 in Review
+permalink: /reports/2026review
 ---
 
 <h1>2025 in Review</h1>
@@ -23,10 +23,10 @@ permalink: /reports/2025review
 	 <p class="text-center display-3"><strong>1,000+</strong></p>
 	</div>
 	<div class="col text-center">
-	 <p class="text-center display-3"><strong>171</strong></p>
+	 <p class="text-center display-3"><strong>160</strong></p>
 	</div>
 	<div class="col text-center">
-	 <p class="text-center display-3"><strong>25,000 €</strong>  </p>
+	 <p class="text-center display-3"><strong>27,000 €</strong>  </p>
 	</div>
 </div>
 
@@ -37,7 +37,7 @@ permalink: /reports/2025review
 		<img src="/assets/2025review/2025_GIRLS_GEMS_1.png" class="img-fluid p-2"  alt="">
 	</div>
 	<div  class="col align-middle">
-		<h3>Fundacio scientira: <span class="font-weight-normal">Girls Gem</span></h3>
+		<h3>Fundacio scientia: <span class="font-weight-normal">Girls Gem</span></h3>
 		<p>Robotics for girls and boys at three underprivileged schools, reaching 217 students.</p>
 		<p class="font-weight-light"><em>From the teachers:</em> “L'alumnat de 5è està molt motivat amb aquestes sessions, ja que no només han pogut seguir les indicacions de la plataforma, sinó que també han tingut l'oportunitat de crear i construir els seus propis projectes. Aquest enfocament pràctic els permet veure els resultats de la seva feina de manera immediata, el que genera una gran satisfacció i afavoreix l'aprenentatge actiu”.</p>
 	</div>
