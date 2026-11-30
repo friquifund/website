@@ -30,7 +30,7 @@ permalink: /reports/2026review
 	</div>
 </div>
 
-<h2>Collaborations</h2>
+<h2>Curricular & Extra Curricular Activities</h2>
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col  align-middle">
@@ -42,6 +42,21 @@ permalink: /reports/2026review
 		<p class="font-weight-light"><em>From the teachers:</em> “L'alumnat de 5è està molt motivat amb aquestes sessions, ja que no només han pogut seguir les indicacions de la plataforma, sinó que també han tingut l'oportunitat de crear i construir els seus propis projectes. Aquest enfocament pràctic els permet veure els resultats de la seva feina de manera immediata, el que genera una gran satisfacció i afavoreix l'aprenentatge actiu”.</p>
 	</div>
 </div>
+
+<div class="row shadow align-items-center my-3">
+	<div  class="col align-middle">
+		<img src="/assets/2025review/2026_EXPLORIUM-3.png" class="img-fluid  p-2" alt="">
+	</div>
+	<div  class="col order-first align-middle">
+		<h3>Explorium <span class="font-weight-normal"></span></h3>
+		<p>Our funding supported extracurricular science and technology programs in high-complexity public school so that STEM can be part of students’ lives year round. We were also able to fund scholarships for 5 students to attend immersive summer camps.</p>
+		<p class="font-wight-light"><em>From the program:</em> “Han pogut viure activitats STEM des de l’hora de llevar-se fins a l’hora d’anar a dormir rodejats d’altres infants i joves amb qui comparteixen la passió per la ciència, les matemàtiques i la tecnologia. […] Tots ells i elles han mostrat moltíssima motivació i han après molt. Sabem que ho han gaudit perquè quan els ho proposem, volen tornar a venir.”</p>
+	</div>
+</div>
+
+<!-- DEQ4Future here!! -->
+
+<h2>Coaching and individual scholarships</h2>
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
@@ -64,17 +79,6 @@ permalink: /reports/2026review
 	</div>
 </div>
 
-<div class="row shadow align-items-center my-3">
-	<div  class="col align-middle">
-		<img src="/assets/2025review/2026_EXPLORIUM-3.png" class="img-fluid  p-2" alt="">
-	</div>
-	<div  class="col order-first align-middle">
-		<h3>Explorium <span class="font-weight-normal"></span></h3>
-		<p>Our funding supported extracurricular science and technology programs in high-complexity public school so that STEM can be part of students’ lives year round. We were also able to fund scholarships for 5 students to attend immersive summer camps.</p>
-		<p class="font-wight-light"><em>From the program:</em> “Han pogut viure activitats STEM des de l’hora de llevar-se fins a l’hora d’anar a dormir rodejats d’altres infants i joves amb qui comparteixen la passió per la ciència, les matemàtiques i la tecnologia. […] Tots ells i elles han mostrat moltíssima motivació i han après molt. Sabem que ho han gaudit perquè quan els ho proposem, volen tornar a venir.”</p>
-	</div>
-</div>
-
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
@@ -86,6 +90,7 @@ permalink: /reports/2026review
 	</div>
 </div>
 
+<h2>Mentoring</h2>
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
