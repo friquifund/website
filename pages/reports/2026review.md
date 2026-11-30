@@ -4,7 +4,7 @@ title: 2026 in Review
 permalink: /reports/2026review
 ---
 
-<h1>2025 in Review</h1>
+<h1>2026 in Review</h1>
 
 <div class="row">
 	<div class="col text-center">
