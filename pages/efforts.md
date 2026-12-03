@@ -25,7 +25,7 @@ You can always find our most recent events on our <a href="https://www.linkedin.
 
 ## Collaboration with NGOs
 
-Tere are many well-structured organizations actively supporting STEM students in need. We acknowledge their experience and collaborate with them through cash donations, so that they can improve or extend their support to even more people. By 2023, FriquiFund has donated {{ site.data.sitetext.total_donated }} to the following NGOs:
+There are many well-structured organizations actively supporting STEM students in need. We acknowledge their experience and collaborate with them through cash donations, so that they can improve or extend their support to even more people. By 2023, FriquiFund has donated {{ site.data.sitetext.total_donated }} to the following NGOs:
 
 1. **<a href="https://www.aeiraval.org" target="_blank">AEIRaval</a>** (Associació Educativa Integral del Raval): Support vulnerable youngsters in Raval and other neighbourhoods in BCN in pursuing studies and finding initial jobs with both sponsorship of study-related costs and coaching.
 1. **<a href="https://www.fundacioires.org/ca/que-fem/ecosistema-de-projectes/projecte-click" target="_blank">IRES</a>** (Click program): Support vulnerable youngsters in Sant Martí in BCN in pursuing tech studies and finding initial jobs with both sponsorship of study-related costs and coaching on social, psychological and educational topics.

@@ -32,7 +32,7 @@ permalink: /otherefforts
 
 **<a href="https://www.fundacioires.org/ca/que-fem/ecosistema-de-projectes/projecte-click" target="_blank">IRES</a>** (Click program): Support vulnerable youngsters in Sant Martí in BCN in pursuing tech studies and finding initial jobs with both sponsorship of study-related costs and coaching on social, psychological and educational topics.
 
-**<a href="https://lutravioleta.com/" target="_blank">Lutravioleta</a>**: Lultravioleta vibra amb la ciència, la tecnologia, l’enginyeria, l’art i les matemàtiques, en definitiva, amb les STEAM. Lutravioleta transmet aquesta passió als infants, joves i adults tot recuperant històries de dones científiques d’arreu per experimentar, tocar, jugar i divertir-se mentre aprenem!
+**<a href="https://lutravioleta.com/" target="_blank">Lutravioleta</a>**: Lutravioleta vibra amb la ciència, la tecnologia, l’enginyeria, l’art i les matemàtiques, en definitiva, amb les STEAM. Lutravioleta transmet aquesta passió als infants, joves i adults tot recuperant històries de dones científiques d’arreu per experimentar, tocar, jugar i divertir-se mentre aprenem!
 
 **<a href="https://migracode.openculturalcenter.org" target="_blank">MigraCode</a>**: Code academy for refugees and migrants via a free 8-month bootcamp for web development or security & IT support.
 
@@ -56,7 +56,7 @@ permalink: /otherefforts
 
 Private BootCamps:
 
-**<a href="https://nuclio.school" target="_blank">Nuclio</a>**: We offer the most compressive digital training with Master’s degrees and specialized intensive courses in Data Science, Digital Product Manager, UX / UI Design, and Digital Marketing via streaming.
+**<a href="https://nuclio.school" target="_blank">Nuclio</a>**: We offer the most comprhensive digital training with Master’s degrees and specialized intensive courses in Data Science, Digital Product Manager, UX / UI Design, and Digital Marketing via streaming.
 
 **<a href="https://www.ironhack.com/es/en" target="_blank">IronHack</a>**: Immersive Bootcamps in Web Development, UX/UI Design, Data Analytics, and Cybersecurity. Supercharge your career and join a global network of next-generation tech leaders.
 

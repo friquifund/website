@@ -29,10 +29,10 @@ permalink: /why-join
 
 <div class="row align-items-center">
 	<div class="col">
-		<p><img src="/assets/carousel/GG8kHaeXAAAs802.jpeg" class="img-fluid img-thumbnail" alt="A man standing in front of a screen on which is projected 'FriquiFund' with a small audience seated in front hof him in a hip looking space with art on the wall."></p>
+		<p><img src="/assets/carousel/GG8kHaeXAAAs802.jpeg" class="img-fluid img-thumbnail" alt="A man standing in front of a screen on which is projected 'FriquiFund' with a small audience seated in front of him in a hip looking space with art on the wall."></p>
 	</div>
 	<div class="col">
-		<p><img src="/assets/carousel/GirlsGems1.png" class="img-fluid img-thumbnail" alt="Two girls from behind looking at a laptop. One of them is pointing someout on the screen."></p>
+		<p><img src="/assets/carousel/GirlsGems1.png" class="img-fluid img-thumbnail" alt="Two girls from behind looking at a laptop. One of them is pointing something out on the screen."></p>
 	</div>
 </div>
 
@@ -78,7 +78,7 @@ permalink: /why-join
         <img src="/assets/carousel/2022-11-escola_auro5.jpg" alt="two small robot sits on a table plugged in to laptops behind them. Young girls are typing and concentrating hard on the latops." class="d-block w-100" alt="...">
         <div class="carousel-caption d-none d-md-block">
           <h5>Fundación Scientia</h5>
-          <p>Robotics once a week in underprivileged shools.</p>
+          <p>Robotics once a week in underprivileged schools.</p>
         </div>
       </div>
       <div class="carousel-item">
