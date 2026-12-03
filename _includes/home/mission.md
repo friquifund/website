@@ -7,7 +7,6 @@
 - We organize fundraising Talks with industry-experts on STEM topics to raise money towards our mission.
 - We hold plenary meetings four times per year.
 
-Want to find more about us? check our [latest news and updates](news.html).
 
 If you like what we do, please consider [joining Us](join-us.html) or [volunteering](get-involved.html)!
 
