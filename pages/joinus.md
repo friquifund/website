@@ -19,7 +19,7 @@ To become a FriquiFund member:
     ASSOC. FRIQUIFUND
     IBAN: ES71 3025 0017 4314 0005 6392
     BIC: CDENESBBXXX
-    Concepte: FriquiFund 2025 - YOUR NAME HERE
+    Concepte: FriquiFund - YOUR NAME HERE
 ```
     
 
