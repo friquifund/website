@@ -34,7 +34,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col  align-middle">
-		<img src="/assets/2025review/2025_GIRLS_GEMS_1.png" class="img-fluid p-2"  alt="">
+		<img src="/assets/2026report/2026_GIRLS_GEMS.jpeg" class="img-fluid p-2"  alt="">
 	</div>
 	<div  class="col align-middle">
 		<h3>Fundacio scientia: <span class="font-weight-normal">Girls Gem</span></h3>
@@ -45,7 +45,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2025review/2026_EXPLORIUM-3.png" class="img-fluid  p-2" alt="">
+		<img src="/assets/2026report/2026_EXPLORIUM.png" class="img-fluid  p-2" alt="">
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Explorium <span class="font-weight-normal"></span></h3>
@@ -55,12 +55,21 @@ permalink: /reports/2026review
 </div>
 
 <!-- DEQ4Future here!! -->
+<div class="row shadow align-items-center my-3">
+	<div  class="col align-middle">
+		<img src="/assets/2026review/??" class="img-fluid  p-2" alt="">
+	</div>
+	<div  class="col order-first align-middle">
+		<h3>DEQ4Future <span class="font-weight-normal"></span></h3>
+		<p>Lorem Ipsum</p>
+	</div>
+</div>
 
 <h2>Coaching and individual scholarships</h2>
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2025review/2025_BCN_ACTUA_migrant_up.jpg" class="img-fluid p-2" alt="">
+		<img src="/assets/2026report/2026_BCN_ACTUA.jpeg" class="img-fluid p-2" alt="">
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Barcelona Actua: <span class="font-weight-normal">Migrant Up & U-Bac</span></h3>
@@ -70,7 +79,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2025review/2025_ires.jpg" class="img-fluid  p-2" alt="">
+		<img src="/assets/2026report/??.jpg" class="img-fluid  p-2" alt="">
 	</div>
 	<div class="col align-middle">
 		<h3>IRES: <span class="font-weight-normal">Click grants</span></h3>
@@ -82,7 +91,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2025review/2025_AEI_RAVAL_3.jpg" class="img-fluid p-2" alt="">
+		<img src="/assets/2026report/??.jpg" class="img-fluid p-2" alt="">
 	</div>
 	<div  class="col align-middle">
 		<h3>AEI Raval <span class="font-weight-normal"></span></h3>
@@ -94,7 +103,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2025review/2025_OCC_GRADUADOS.jpg" class="img-fluid p-2" alt="">
+		<img src="/assets/2026report/2026_jobbuddies.jpg" class="img-fluid p-2" alt="">
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>MigraCode <span class="font-weight-normal">JobBuddies</span></h3>
@@ -113,7 +122,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2025review/2025_Sortida_Mobile_World_Congress.jpg" class="img-fluid p-2" alt="">
+		<img src="/assets/2026report/2025_Sortida_Mobile_World_Congress.jpg" class="img-fluid p-2" alt="">
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Mobile World Congress visit</h3>
@@ -123,21 +132,11 @@ permalink: /reports/2026review
 
 
 
-<div class="row shadow align-items-center my-3">
-	<div  class="col align-middle">
-		<img src="/assets/2025review/2025_TECHHEROES_3.png" class="img-fluid p-2" alt="">
-	</div>
-	<div  class="col">
-		<h3>Tech Heroes</h3>
-		<p>Last May we held the "Tech Heroes" event at CosmoCaixa. This initiative is primarily designed for girls in secondary education (ESO) attending schools in highly complex environments. It offers an opportunity to explore STEM fields through engagement with role models in these sectors. The event involves spending a day at CosmoCaixa, listening to talks by female experts in AI, robotics, technology, and science, with the aim of showing the students that these disciplines are for them too.</p>
-
-	</div>
-</div>
 
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2025review/2026_OCC_RECOLLIDA_PREMI_TALENT_2.jpg" class="img-fluid p-2" alt="">
+		<img src="/assets/2026report/2026_OCC_RECOLLIDA_PREMI_TALENT_2.jpg" class="img-fluid p-2" alt="">
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Premi Talent</h3>
