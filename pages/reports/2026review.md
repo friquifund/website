@@ -122,7 +122,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2026report/2025_Sortida_Mobile_World_Congress.jpg" class="img-fluid p-2" alt="">
+		<img src="/assets/2026report/2026_MWC.jpg" class="img-fluid p-2" alt="">
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Mobile World Congress visit</h3>
