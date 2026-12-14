@@ -48,7 +48,7 @@ permalink: /otherefforts
 
 **<a href="https://codeop.tech" target="_blank">CodeOp</a>**: CodeOp was founded in 2018 to help solve the gender disparity in tech. From Barcelona to London, we’re 100% focused on supporting women, trans and gender non-conforming individuals who want to transition to, or upskill in tech.
 
-**<a href="http://donalo.org" target="_blank">donalo.org</a>**: We are a circular economy marketplace to sell, rent or exchange goods for a second (or third) life.
+**<a href="https://donalo.org" target="_blank">donalo.org</a>**: We are a circular economy marketplace to sell, rent or exchange goods for a second (or third) life.
 
 **<a href="https://www.innovamat.com" target="_blank">InnovaMat</a>**: The k-8 math curriculum you will love.
 
