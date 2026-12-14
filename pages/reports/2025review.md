@@ -112,7 +112,7 @@ permalink: /reports/2025review
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Mobile World Congress visit</h3>
-		<p>We returned to MWC in 2025! A group of FriquiFund members, and some 30 students from Barcelona Actua, Fundació IRES, and Prometheus enjoyed a guided tour and were able to take advantage of the opportunity.</p>
+		<p>We returned to MWC in 2025! A group of FriquiFund members, and some 30 students from Barcelona Actua, Fundació IRES, and Prometeus enjoyed a guided tour and were able to take advantage of the opportunity.</p>
 	</div>
 </div>
 

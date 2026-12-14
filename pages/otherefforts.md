@@ -1,10 +1,10 @@
 ---
 layout: page
-title: OtherEfforts
+title: Other Efforts
 permalink: /otherefforts
 ---
 
-### NGOs and companies working in areas that overlap with FriquiFund interests:
+# NGOs and companies working in areas that overlap with FriquiFund interests:
 
 **<a href="https://www.aeiraval.org" target="_blank">AEIRaval</a>** (Associació Educativa Integral del Raval): Support vulnerable youngsters in Raval and other neighbourhoods in BCN in pursuing studies and finding initial jobs with both sponsorship of study-related costs and coaching.
 
@@ -56,7 +56,7 @@ permalink: /otherefforts
 
 Private BootCamps:
 
-**<a href="https://nuclio.school" target="_blank">Nuclio</a>**: We offer the most comprhensive digital training with Master’s degrees and specialized intensive courses in Data Science, Digital Product Manager, UX / UI Design, and Digital Marketing via streaming.
+**<a href="https://nuclio.school" target="_blank">Nuclio</a>**: We offer the most comprehensive digital training with Master’s degrees and specialized intensive courses in Data Science, Digital Product Manager, UX / UI Design, and Digital Marketing via streaming.
 
 **<a href="https://www.ironhack.com/es/en" target="_blank">IronHack</a>**: Immersive Bootcamps in Web Development, UX/UI Design, Data Analytics, and Cybersecurity. Supercharge your career and join a global network of next-generation tech leaders.
 

@@ -1,7 +1,8 @@
 ---
 layout: page
-title: Mentoring
+title: Mentoría
 permalink: /mentoring/es
+lang: es
 ---
 
 # Mentoría
