@@ -152,7 +152,7 @@ permalink: /reports/2026review
 </div>
 
 <div class="row shadow align-items-center my-3">
-	<div  class="col order-first align-middle">
+	<div  class="col align-middle">
 		<img src="/assets/2026report/2026_OCC_RECOLLIDA_PREMI_TALENT_2.jpg" class="img-fluid p-2" alt="a group photo taken outside with a young man holding up an award in the centre">
 	</div>
 	<div  class="col order-first align-middle">
