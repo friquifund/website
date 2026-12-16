@@ -58,7 +58,7 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
-		<img src="/assets/2026review/2026_deq4future.png" class="img-fluid  p-2" alt="two smiling children working at a laptop">
+		<img src="/assets/2026report/2026_deq4future.png" class="img-fluid  p-2" alt="two smiling children working at a laptop">
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>DEQ4Future <span class="font-weight-normal"></span></h3>
@@ -83,7 +83,7 @@ permalink: /reports/2026review
 	<div  class="col align-middle">
 		<img src="/assets/2026report/2026_ires.jpg" class="img-fluid  p-2" alt="a child from behind working on a computer with a complicated looking CAD diagram on it and next to them a small robotic car, similar to what is on the screen.">
 	</div>
-	<div class="col align-middle">
+	<div class="col order-first align-middle">
 		<h3>IRES: <span class="font-weight-normal">Click grants</span></h3>
 		<p>This program aims to supports young people who wish to continue with post-compulsory studies in STEM fields with individualised mentoring, tuition grants and other economic necessities. We were able to fund the grants for four students. Furthermore, FriquiFund members had the opportunity to provide mentoring to the young people, sharing their know-how and experience.</p>
 		<p class="font-weight-light"><em>From a student:</em> “Per a mi el Click és més que una oportunitat, és el camí que em porta a complir els meus somnis.”</p>
@@ -94,7 +94,7 @@ permalink: /reports/2026review
 	<div  class="col align-middle">
 		<img src="/assets/2026report/2026_aei_raval.png" class="img-fluid p-2" alt="Children in a classroom working together on a project around a table">
 	</div>
-	<div  class="col order-first  align-middle">
+	<div  class="col   align-middle">
 		<h3>AEI Raval <span class="font-weight-normal"></span></h3>
 		<p>Our members donated laptops, enabling students to access technological tools and learning opportunities. For this campaign we collected used laptops, inspected them and refurbished them for students in need. We were also able to provide additional funds toward the purchase of IT equipment to assist young people with their studies.</p>
 	</div>
@@ -120,7 +120,7 @@ permalink: /reports/2026review
 	<div  class="col align-middle">
 		<img src="/assets/2026report/2026_MWC.jpg" class="img-fluid p-2" alt="">
 	</div>
-	<div  class="col order-first align-middle">
+	<div  class="col align-middle">
 		<h3>Mobile World Congress visit</h3>
 		<p>We returned to MWC in 2026! A group of 15 FriquiFund members, and some 34 students from Fundació BarcelonActua, Club Prometeus, Fundació IRES and MigraCode Barcelona enjoyed a guided tour and were able to take advantage of the opportunity to make new connections and see new opportunities.</p>
 	</div>
@@ -140,7 +140,7 @@ permalink: /reports/2026review
 	<div  class="col align-middle">
 		<img src="/assets/2026report/2026_OCC_RECOLLIDA_PREMI_TALENT_2.jpg" class="img-fluid p-2" alt="a group photo taken outside with a young man holding up an award in the centre">
 	</div>
-	<div  class="col order-first align-middle">
+	<div  class="col align-middle">
 		<h3>Premi Talent</h3>
 		<p>The Friqufund & Migracode Collaboration was recognized with the Talent Award 2025 in the category of SDG, Equality and Solidarity. Presented by the Fundació Impulsa Talentum, this prestigious recognition celebrates the success of the Job Buddies mentoring program. This recognition highlights the joint effort and impact of the Project in advancing inclusion and equal opportunities within the tech sector. The award ceremony also provided a platform to further showcase and amplify the work carried out through this partnership.</p>
 	</div>
