@@ -147,6 +147,7 @@ permalink: /reports/2026review
             <li>AI in Action: LLMs from Security to Evaluation at Scale <em>with Cristian Cantón and Jorge Palomar</em></li>
             <li>Agentic AI: Knowledge and Orchestration <em>with Borja Balle and Elisenda Bou</em></li>
             <li>Evaluating ML: When We will Stop Fooling Ourselves? <em>with Ricardo Baeza-Yates</em></li>
+        </ul>
 	</div>
 </div>
 
