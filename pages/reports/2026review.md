@@ -36,7 +36,7 @@ permalink: /reports/2026review
 	<div  class="col  align-middle">
 		<img src="/assets/2026report/2026_GIRLS_GEMS.jpeg" class="img-fluid p-2"  alt="Two children from the back, leaning over and peering intently at a laptop screen">
 	</div>
-	<div  class="col align-middle">
+	<div  class="col order-first align-middle">
 		<h3>Fundacio scientia: <span class="font-weight-normal">Girls Gem</span></h3>
 		<p>Robotics for girls and boys at three underprivileged schools, reaching 217 students.</p>
 		<p class="font-weight-light"><em>From the teachers:</em> “Són activitats molt dinàmiques i divertides, els motiven molt.” <br/>
@@ -50,7 +50,7 @@ permalink: /reports/2026review
 	<div  class="col align-middle">
 		<img src="/assets/2026report/2026_EXPLORIUM.png" class="img-fluid  p-2" alt="a dark room with children working at low tables that are covered in cool looking glowing paint">
 	</div>
-	<div  class="col order-first align-middle">
+	<div  class="col  align-middle">
 		<h3>Explorium <span class="font-weight-normal"></span></h3>
 		<p>Our funding supported extracurricular science and technology programs in high-complexity public school so that STEM can be part of students’ lives year round. We were also able to fund scholarships for 5 students to attend immersive summer camps, with activities such as Microbit, construction of electric motors, laser sound transmission, gas experiments, and calcium carbide lamps.</p>
 	</div>
