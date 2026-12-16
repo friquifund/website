@@ -138,6 +138,20 @@ permalink: /reports/2026review
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col align-middle">
+		<img src="/assets/2026report/2026_talk.jpg" class="img-fluid p-2" alt="A woman holding a microphone while looking at the slide being projected next to her which reads One brain. One lifetime. One library within reach. on a purple background">
+	</div>
+	<div  class="col align-middle">
+		<h3>FriquiFund Talks</h3>
+		<p>We hosted three talks this year, all of which were a great success:</p>
+        <ul>
+            <li>AI in Action: LLMs from Security to Evaluation at Scale <em>with Cristian Cantón and Jorge Palomar</em></li>
+            <li>Agentic AI: Knowledge and Orchestration <em>with Borja Balle and Elisenda Bou</em></li>
+            <li>Evaluating ML: When We will Stop Fooling Ourselves? <em>with Ricardo Baeza-Yates</em></li>
+	</div>
+</div>
+
+<div class="row shadow align-items-center my-3">
+	<div  class="col order-first align-middle">
 		<img src="/assets/2026report/2026_OCC_RECOLLIDA_PREMI_TALENT_2.jpg" class="img-fluid p-2" alt="a group photo taken outside with a young man holding up an award in the centre">
 	</div>
 	<div  class="col align-middle">
