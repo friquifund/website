@@ -155,7 +155,7 @@ permalink: /reports/2026review
 	<div  class="col order-first align-middle">
 		<img src="/assets/2026report/2026_OCC_RECOLLIDA_PREMI_TALENT_2.jpg" class="img-fluid p-2" alt="a group photo taken outside with a young man holding up an award in the centre">
 	</div>
-	<div  class="col align-middle">
+	<div  class="col order-first align-middle">
 		<h3>Premi Talent</h3>
 		<p>The Friqufund & Migracode Collaboration was recognized with the Talent Award 2025 in the category of SDG, Equality and Solidarity. Presented by the Fundació Impulsa Talentum, this prestigious recognition celebrates the success of the Job Buddies mentoring program. This recognition highlights the joint effort and impact of the Project in advancing inclusion and equal opportunities within the tech sector. The award ceremony also provided a platform to further showcase and amplify the work carried out through this partnership.</p>
 	</div>
