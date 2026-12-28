@@ -87,7 +87,7 @@ permalink: /reports/2026review
 		<h3>IRES: <span class="font-weight-normal">Click grants</span></h3>
 		<p>This program aims to supports young people who wish to continue with post-compulsory studies in STEM fields with individualised mentoring, tuition grants and other economic necessities. We were able to fund the grants for four students. Furthermore, FriquiFund members had the opportunity to provide mentoring to the young people, sharing their know-how and experience.</p>
 		<p class="font-weight-light">From a student: <em>“Per a mi el Click és més que una oportunitat, és el camí que em porta a complir els meus somnis.”</em></p>
-		<p class="font-weight-light"><em>For me Click is more than an opportunity, it is a path that leads to my dreams.</em></p>
+		<p class="font-weight-light"><em>“For me Click is more than an opportunity, it is a path that leads to my dreams.”</em></p>
 	</div>
 </div>
 
@@ -108,10 +108,10 @@ permalink: /reports/2026review
 		<img src="/assets/2026report/2026_jobbuddies.jpg" class="img-fluid p-2" alt="A group of young people with congress lanyards and badges standing in a large conference hall full of booths and displays while listening to an explanation from a man in a suite.">
 	</div>
 	<div  class="col order-first align-middle">
-		<h3>MigraCode <span class="font-weight-normal">JobBuddies</span></h3>
-		<p>We continued our JobBuddies collaboration with Migracode, in which we provide direct mentorship to students looking to land their first job in tech. It spans 8 weeks with one-hour session each week, providing structured assistance to find a job and covering topics such as CV preparation, job search techniques, crafting cover letters, interview readiness and mock interviews.</p>
-		<p class="font-weight-light">From a mentee: <em>“I really enjoyed the program, and with the mentor I was assigned, I felt very guided and supported. […] If I had to choose one part that helped me the most, it would be improving my CV—I felt it was something I had overlooked and really needed to work on. I’m continuing to apply and look for opportunities, and I’m excited to take the next step in my career!"</em></p>
-		<p class="font-weight-light">From a FriquiFund mentor: <em>“Mentoring with JobBuddies has been a really meaningful experience. The best part is watching mentees shift from uncertainty to confidence—understanding what that job offer is actually asking for, why they’re a fit, and how to show it. If you’ve worked in tech or hired for tech roles, your perspective is exactly what first‑time applicants need.”</em></p>
+		<h3>MigraCode: <span class="font-weight-normal">JobBuddies</span></h3>
+		<p>We continued our JobBuddies collaboration with MigraCode, in which we provide direct mentorship to students looking to land their first job in tech. It spans 8 weeks with one-hour session each week, providing structured assistance to find a job and covering topics such as CV preparation, job search techniques, crafting cover letters, interview readiness and mock interviews.</p>
+		<p class="font-weight-light">From a mentee: <em>“I really enjoyed the program, and with the mentor I was assigned, I felt very guided and supported. […] If I had to choose one part that helped me the most, it would be improving my CV – I felt it was something I had overlooked and really needed to work on. I’m continuing to apply and look for opportunities, and I’m excited to take the next step in my career!"</em></p>
+		<p class="font-weight-light">From a FriquiFund mentor: <em>“Mentoring with JobBuddies has been a really meaningful experience. The best part is watching mentees shift from uncertainty to confidence – understanding what that job offer is actually asking for, why they’re a fit, and how to show it. If you’ve worked in tech or hired for tech roles, your perspective is exactly what first‑time applicants need.”</em></p>
 	</div>
 </div>
 
@@ -145,9 +145,9 @@ permalink: /reports/2026review
 		<h3>FriquiFund talks</h3>
 		<p>We hosted three talks this year, all of which were a great success:</p>
         <ul>
-            <li>AI in Action: LLMs from Security to Evaluation at Scale <em>with Cristian Cantón and Jorge Palomar</em></li>
-            <li>Agentic AI: Knowledge and Orchestration <em>with Borja Balle and Elisenda Bou</em></li>
-            <li>Evaluating ML: When We will Stop Fooling Ourselves? <em>with Ricardo Baeza-Yates</em></li>
+            <li>AI in Action: LLMs from Security to Evaluation at Scale <em>with Cristian Cantón (director Barcelona Supercomputing Center) and Jorge Palomar (CEO and co-founder Galtea AI)</em></li>
+            <li>Agentic AI: Knowledge and Orchestration <em>with Borja Balle (co-founder of Optiak) and Elisenda Bou (CEO and co-founder of Cala)</em></li>
+            <li>Evaluating ML: When We will Stop Fooling Ourselves? <em>with Ricardo Baeza-Yates (Search Chief Scientist at You.com)</em></li>
         </ul>
 	</div>
 </div>
@@ -158,7 +158,7 @@ permalink: /reports/2026review
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Premi Talent</h3>
-		<p>The Friqufund & Migracode Collaboration was recognized with the Talent Award 2025 in the category of SDG, Equality and Solidarity. Presented by the Fundació Impulsa Talentum, this prestigious recognition celebrates the success of the Job Buddies mentoring program. This recognition highlights the joint effort and impact of the Project in advancing inclusion and equal opportunities within the tech sector. The award ceremony also provided a platform to further showcase and amplify the work carried out through this partnership.</p>
+		<p>The Friqufund & MigraCode Collaboration was recognized with the Talent Award 2025 in the category of SDG, Equality and Solidarity. Presented by the Fundació Impulsa Talentum, this prestigious recognition celebrates the success of the Job Buddies mentoring program. This recognition highlights the joint effort and impact of the Project in advancing inclusion and equal opportunities within the tech sector. The award ceremony also provided a platform to further showcase and amplify the wrk carried out through this partnership.</p>
 	</div>
 </div>
 
