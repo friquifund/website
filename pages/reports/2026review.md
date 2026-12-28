@@ -14,7 +14,7 @@ permalink: /reports/2026review
 	 <h2>FriquiFund Members</h2>
 	</div>
 	<div class="col text-center">
-	 <h2>Total Donations</h2>
+	 <h2>Total Donated</h2>
 	</div>
 </div>
 
@@ -30,14 +30,14 @@ permalink: /reports/2026review
 	</div>
 </div>
 
-<h2>Curricular & Extra Curricular Activities</h2>
+<h2>Curricular & extra curricular activities</h2>
 
 <div class="row shadow align-items-center my-3">
 	<div  class="col  align-middle">
 		<img src="/assets/2026report/2026_GIRLS_GEMS.jpeg" class="img-fluid p-2"  alt="Two children from the back, leaning over and peering intently at a laptop screen">
 	</div>
 	<div  class="col order-first align-middle">
-		<h3>Fundacio scientia: <span class="font-weight-normal">Girls Gem</span></h3>
+		<h3>Fundació Scientia: <span class="font-weight-normal">Girls Gem</span></h3>
 		<p>Robotics for girls and boys at three underprivileged schools, reaching 217 students.</p>
 		<p class="font-weight-light"><em>From the teachers:</em> “Són activitats molt dinàmiques i divertides, els motiven molt.” <br/>
 “Els dijous és l’únic dia que no falta ningú perquè hi ha robòtica; diuen que és el millor dia de la setmana.”</p>
@@ -131,7 +131,7 @@ permalink: /reports/2026review
 		<img src="/assets/2026report/2026_students_setting_up_laptops_for_aei_2.jpg" class="img-fluid p-2" alt="a group of five college aged students taking a selfie with a table full of new laptops being setup">
 	</div>
 	<div  class="col order-first align-middle">
-		<h3>Laptop Setup & Donation</h3>
+		<h3>Laptop setup & donation</h3>
 		<p>A team of FriquiFund student geeks volunteered to help out other NGOs. They spent the day setting up laptops donated by HP so that AEIRaval could use them to help teach the next generation.</p>
 	</div>
 </div>
@@ -141,7 +141,7 @@ permalink: /reports/2026review
 		<img src="/assets/2026report/2026_talk.jpg" class="img-fluid p-2" alt="A woman holding a microphone while looking at the slide being projected next to her which reads One brain. One lifetime. One library within reach. on a purple background">
 	</div>
 	<div  class="col align-middle">
-		<h3>FriquiFund Talks</h3>
+		<h3>FriquiFund talks</h3>
 		<p>We hosted three talks this year, all of which were a great success:</p>
         <ul>
             <li>AI in Action: LLMs from Security to Evaluation at Scale <em>with Cristian Cantón and Jorge Palomar</em></li>
