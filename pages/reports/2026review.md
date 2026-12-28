@@ -39,10 +39,10 @@ permalink: /reports/2026review
 	<div  class="col order-first align-middle">
 		<h3>Fundació Scientia: <span class="font-weight-normal">Girls Gem</span></h3>
 		<p>Robotics for girls and boys at three underprivileged schools, reaching 217 students.</p>
-		<p class="font-weight-light"><em>From the teachers:</em> “Són activitats molt dinàmiques i divertides, els motiven molt.” <br/>
-“Els dijous és l’únic dia que no falta ningú perquè hi ha robòtica; diuen que és el millor dia de la setmana.”</p>
-        <p class="font-weight-light">“They are very dynamic and fun activities, they motivate them a lot.”<br/>
-“Thursdays are the only day that no one is missing because there is robotics; they say it’s the best day of the week.”</p>
+		<p class="font-weight-light">From the teachers: <em>“Són activitats molt dinàmiques i divertides, els motiven molt.” <br/>
+“Els dijous és l’únic dia que no falta ningú perquè hi ha robòtica; diuen que és el millor dia de la setmana.”</em></p>
+        <p class="font-weight-light"><em>“They are very dynamic and fun activities, they motivate them a lot.”<br/>
+“Thursdays are the only day that no one is missing because there is robotics; they say it’s the best day of the week.”</em></p>
 	</div>
 </div>
 
@@ -52,7 +52,7 @@ permalink: /reports/2026review
 	</div>
 	<div  class="col  align-middle">
 		<h3>Explorium <span class="font-weight-normal"></span></h3>
-		<p>Our funding supported extracurricular science and technology programs in high-complexity public school so that STEM can be part of students’ lives year round. We were also able to fund scholarships for 5 students to attend immersive summer camps, with activities such as Microbit, construction of electric motors, laser sound transmission, gas experiments, and calcium carbide lamps.</p>
+		<p>Our funding supported extracurricular science and technology programs at a high-complexity public school so that STEM can be part of students’ lives year round. We were also able to fund scholarships for 5 students to attend immersive summer camps, with activities such as Microbit, construction of electric motors, laser sound transmission, gas experiments, and calcium carbide lamps.</p>
 	</div>
 </div>
 
@@ -86,7 +86,8 @@ permalink: /reports/2026review
 	<div class="col order-first align-middle">
 		<h3>IRES: <span class="font-weight-normal">Click grants</span></h3>
 		<p>This program aims to supports young people who wish to continue with post-compulsory studies in STEM fields with individualised mentoring, tuition grants and other economic necessities. We were able to fund the grants for four students. Furthermore, FriquiFund members had the opportunity to provide mentoring to the young people, sharing their know-how and experience.</p>
-		<p class="font-weight-light"><em>From a student:</em> “Per a mi el Click és més que una oportunitat, és el camí que em porta a complir els meus somnis.”</p>
+		<p class="font-weight-light">From a student: <em>“Per a mi el Click és més que una oportunitat, és el camí que em porta a complir els meus somnis.”</em></p>
+		<p class="font-weight-light"><em>For me Click is more than an opportunity, it is a path that leads to my dreams.</em></p>
 	</div>
 </div>
 
@@ -109,8 +110,8 @@ permalink: /reports/2026review
 	<div  class="col order-first align-middle">
 		<h3>MigraCode <span class="font-weight-normal">JobBuddies</span></h3>
 		<p>We continued our JobBuddies collaboration with Migracode, in which we provide direct mentorship to students looking to land their first job in tech. It spans 8 weeks with one-hour session each week, providing structured assistance to find a job and covering topics such as CV preparation, job search techniques, crafting cover letters, interview readiness and mock interviews.</p>
-		<p class="font-weight-light"><em>From a mentee:</em> “I really enjoyed the program, and with the mentor I was assigned, I felt very guided and supported. […] If I had to choose one part that helped me the most, it would be improving my CV—I felt it was something I had overlooked and really needed to work on. I’m continuing to apply and look for opportunities, and I’m excited to take the next step in my career!"</p>
-		<p class="font-weight-light"><em>From a FriquiFund mentor:</em> “Mentoring with JobBuddies has been a really meaningful experience. The best part is watching mentees shift from uncertainty to confidence—understanding what that job offer is actually asking for, why they’re a fit, and how to show it. If you’ve worked in tech or hired for tech roles, your perspective is exactly what first‑time applicants need.”</p>
+		<p class="font-weight-light">From a mentee: <em>“I really enjoyed the program, and with the mentor I was assigned, I felt very guided and supported. […] If I had to choose one part that helped me the most, it would be improving my CV—I felt it was something I had overlooked and really needed to work on. I’m continuing to apply and look for opportunities, and I’m excited to take the next step in my career!"</em></p>
+		<p class="font-weight-light">From a FriquiFund mentor: <em>“Mentoring with JobBuddies has been a really meaningful experience. The best part is watching mentees shift from uncertainty to confidence—understanding what that job offer is actually asking for, why they’re a fit, and how to show it. If you’ve worked in tech or hired for tech roles, your perspective is exactly what first‑time applicants need.”</em></p>
 	</div>
 </div>
 
