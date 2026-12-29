@@ -37,7 +37,7 @@ permalink: /reports/2026review
 		<img src="/assets/2026report/2026_GIRLS_GEMS.jpeg" class="img-fluid p-2"  alt="Two children from the back, leaning over and peering intently at a laptop screen">
 	</div>
 	<div  class="col order-first align-middle">
-		<h3>Fundació Scientia: <span class="font-weight-normal">Girls Gem</span></h3>
+		<h3>Fundació Scientia: <span class="font-weight-normal">Girls Gems</span></h3>
 		<p>Robotics for girls and boys at three underprivileged schools, reaching 217 students.</p>
 		<p class="font-weight-light">From the teachers: <em>“Són activitats molt dinàmiques i divertides, els motiven molt.” <br/>
 “Els dijous és l’únic dia que no falta ningú perquè hi ha robòtica; diuen que és el millor dia de la setmana.”</em></p>
@@ -74,8 +74,8 @@ permalink: /reports/2026review
 		<img src="/assets/2026report/2026_BCN_ACTUA.jpeg" class="img-fluid p-2" alt="A group photo of young people holding up certificates">
 	</div>
 	<div  class="col align-middle">
-		<h3>Barcelona Actua: <span class="font-weight-normal">Migrant Up & U-Bac</span></h3>
-		<p>Scholarship that cover tuition and mentorship so students can continue studying. The program involves both group meetings and individualized support; a mentor ensures personalized follow-up and guidance to help students achieve their goals. Particular highlights for the students this year was FriquiFund member Elisenda Bau’s talk and the visit – co-organized withh FriquiFund – to the World Mobile Congress.</p>
+		<h3>BarcelonaActua: <span class="font-weight-normal">Migrant Up & U-Bac</span></h3>
+		<p>Scholarship that cover tuition and mentorship so students can continue studying. The program involves both group meetings and individualized support; a mentor ensures personalized follow-up and guidance to help students achieve their goals. Particular highlights for the students this year was FriquiFund member Elisenda Bou’s talk and the visit – co-organized with FriquiFund – to the Mobile Word Congress.</p>
 	</div>
 </div>
 
@@ -96,7 +96,7 @@ permalink: /reports/2026review
 		<img src="/assets/2026report/2026_aei_raval.png" class="img-fluid p-2" alt="Children in a classroom working together on a project around a table">
 	</div>
 	<div  class="col   align-middle">
-		<h3>AEI Raval <span class="font-weight-normal"></span></h3>
+		<h3>AEIRaval <span class="font-weight-normal"></span></h3>
 		<p>Our members donated laptops, enabling students to access technological tools and learning opportunities. For this campaign we collected used laptops, inspected them and refurbished them for students in need. We were also able to provide additional funds toward the purchase of IT equipment to assist young people with their studies.</p>
 	</div>
 </div>
@@ -147,7 +147,7 @@ permalink: /reports/2026review
         <ul>
             <li>AI in Action: LLMs from Security to Evaluation at Scale <em>with Cristian Cantón (director Barcelona Supercomputing Center) and Jorge Palomar (CEO and co-founder Galtea AI)</em></li>
             <li>Agentic AI: Knowledge and Orchestration <em>with Borja Balle (co-founder of Optiak) and Elisenda Bou (CEO and co-founder of Cala)</em></li>
-            <li>Evaluating ML: When We will Stop Fooling Ourselves? <em>with Ricardo Baeza-Yates (Search Chief Scientist at You.com)</em></li>
+            <li>Evaluating ML: When Will We Stop Fooling Ourselves? <em>with Ricardo Baeza-Yates (Search Chief Scientist at You.com)</em></li>
         </ul>
 	</div>
 </div>
@@ -158,7 +158,7 @@ permalink: /reports/2026review
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>Premi Talent</h3>
-		<p>The Friqufund & MigraCode Collaboration was recognized with the Talent Award 2025 in the category of SDG, Equality and Solidarity. Presented by the Fundació Impulsa Talentum, this prestigious recognition celebrates the success of the Job Buddies mentoring program. This recognition highlights the joint effort and impact of the Project in advancing inclusion and equal opportunities within the tech sector. The award ceremony also provided a platform to further showcase and amplify the wrk carried out through this partnership.</p>
+		<p>The FriquiFund & MigraCode Collaboration was recognized with the Talent Award 2025 in the category of SDG, Equality and Solidarity. Presented by the Fundació Impulsa Talentum, this prestigious recognition celebrates the success of the Job Buddies mentoring program. This recognition highlights the joint effort and impact of the Project in advancing inclusion and equal opportunities within the tech sector. The award ceremony also provided a platform to further showcase and amplify the work carried out through this partnership.</p>
 	</div>
 </div>
 
