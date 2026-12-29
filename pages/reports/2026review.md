@@ -164,7 +164,7 @@ permalink: /reports/2026review
 <div class="row">
 	<div class="col text-center">
 		<h2>Thank you for a wonderful year!</h2>
-		<p>Thank you to our amazing members for making all of this possible, and to our corporate sponsors for their invaluable support.</p>
+		<p class="lead text-center">Thank you to our amazing members for making all of this possible, and to our corporate sponsors for their invaluable support.</p>
 	</div>
 </div>
 <div class="row">
