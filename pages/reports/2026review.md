@@ -109,7 +109,7 @@ permalink: /reports/2026review
 	</div>
 	<div  class="col order-first align-middle">
 		<h3>MigraCode: <span class="font-weight-normal">JobBuddies</span></h3>
-		<p>We continued our JobBuddies collaboration with MigraCode, in which we provide direct mentorship to students looking to land their first job in tech. It spans 8 weeks with one-hour session each week, providing structured assistance to find a job and covering topics such as CV preparation, job search techniques, crafting cover letters, interview readiness and mock interviews.</p>
+		<p>We continued our JobBuddies collaboration with MigraCode, in which we provide direct mentorship to students looking to land their first job in tech. It spans 8 weeks with one-hour session each week, providing structured assistance to find a job and covering topics such as CV preparation, job search techniques, crafting cover letters, interview readiness and mock interviews. <a href="/get-involved">Learn more about how you can get involved.</a></p>
 		<p class="font-weight-light">From a mentee: <em>“I really enjoyed the program, and with the mentor I was assigned, I felt very guided and supported. […] If I had to choose one part that helped me the most, it would be improving my CV – I felt it was something I had overlooked and really needed to work on. I’m continuing to apply and look for opportunities, and I’m excited to take the next step in my career!"</em></p>
 		<p class="font-weight-light">From a FriquiFund mentor: <em>“Mentoring with JobBuddies has been a really meaningful experience. The best part is watching mentees shift from uncertainty to confidence – understanding what that job offer is actually asking for, why they’re a fit, and how to show it. If you’ve worked in tech or hired for tech roles, your perspective is exactly what first‑time applicants need.”</em></p>
 	</div>
@@ -169,6 +169,7 @@ permalink: /reports/2026review
 </div>
 <div class="row">
 	<div class="col">
+		<style>#corporatesection {display:none}</style>
 		{% include corporatepartners.html id='corporatesection' title='Corporate Partners' %}
  
 	</div>
