@@ -159,7 +159,8 @@ permalink: /reports/2026review
 	<div  class="col order-first align-middle">
 		<h3>Premi Talent</h3>
 		<p>The FriquiFund & MigraCode Collaboration was recognized with the Talent Award 2025 in the category of SDG, Equality and Solidarity. Presented by the Fundació Impulsa Talentum, this prestigious recognition celebrates the success of the Job Buddies mentoring program. This recognition highlights the joint effort and impact of the Project in advancing inclusion and equal opportunities within the tech sector. The award ceremony also provided a platform to further showcase and amplify the work carried out through this partnership.</p>
-	</div>   
+	</div>  
+	</div> 
 	<div class="row">
 	<div class="col text-center">
 		<h2>Thank you for a wonderful year!</h2>
